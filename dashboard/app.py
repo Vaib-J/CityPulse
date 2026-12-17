@@ -127,7 +127,7 @@ with left:
         }
     )
 
-    st.plotly_chart(fig_aqi, use_container_width=True)
+    st.plotly_chart(fig_aqi, width="stretch")
 
 
 with right:
@@ -159,7 +159,7 @@ with right:
         }
     )
 
-    st.plotly_chart(fig_pollutants, use_container_width=True)
+    st.plotly_chart(fig_pollutants, width="stretch")
 
 
 st.markdown("---")
@@ -197,7 +197,7 @@ fig_category = px.bar(
     }
 )
 
-st.plotly_chart(fig_category, use_container_width=True)
+st.plotly_chart(fig_category, width="stretch")
 
 
 st.markdown("---")
@@ -211,7 +211,7 @@ st.subheader("City-wise Historical Summary")
 
 st.dataframe(
     summary_df,
-    use_container_width=True,
+    width="stretch",
     hide_index=True
 )
 
